@@ -1,0 +1,9 @@
+{
+  "name": "Daily Cozy Logic (EN / DE)",
+  "short_name": "DailyLogic",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#1f5f5b",
+  "description": "Daily zero-guessing mystery logic grid and nonogram puzzle by SilentStudioCo."
+}
